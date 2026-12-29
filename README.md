@@ -10,7 +10,17 @@ Implementing shall be done according forthcoming CEN/CENELEC Standards
      EN 18222 DPP - Application Programming Interfaces (APIs) for the product passport lifecycle management and searchability 
 
 - download standards here: 
-  https://standards.cencenelec.eu/ords/f?p=205:32:::::FSP_ORG_ID,FSP_LANG_ID:3342699,25&cs=1FC22FDE02FD51137ADC6BE8CA4E10E8F 
+  https://standards.cencenelec.eu/ords/f?p=205:32:::::FSP_ORG_ID,FSP_LANG_ID:3342699,25&cs=1FC22FDE02FD51137ADC6BE8CA4E10E8F
+  cost free (in german, registration necessary) here:
+  https://www.harmonisierte-normen-in-europa.de/de/normen/1088656!search?pageNum=19    
+
+Updated requirements of EC registry:
+-----
+in Publications of 30th October EC changed data scheme for DPP
+in the meantime we reflected the new requirements in the freeDPP software
+unfortunately, 18th December another change occurred, therefore it made no sense to publish our update
+
+new version reflecting new announcement of EC will be published here soon, after christmas holidays.
 
 public test environment:
 -----
